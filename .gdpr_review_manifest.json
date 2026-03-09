@@ -1,0 +1,21 @@
+{
+  "base_commit": "09e80b403c154392673666e0c7e70314a5c33b10",
+  "base_commit_sha": "23b157f1aac8bddd8b05cb901232ec401700359e",
+  "branch": "code-review/23b157f1-f5c5c69d09fd",
+  "buggy_files": [
+    "app/views/users/registrations/_form.html.haml",
+    "config/locales/en.yml"
+  ],
+  "case_id": "f5c5c69d09fd",
+  "code_base_b": "inaturalist/inaturalist",
+  "schema_version": 2,
+  "target_files": [
+    "app/views/users/registrations/_form.html.haml",
+    "config/locales/en.yml",
+    "app/views/messages/index.html.haml",
+    "app/views/sites/affiliation.cs.html",
+    "db/migrate/20180504213719_create_deleted_sounds.rb",
+    "public/mapMarkers/mm_32_iNatGreen_V.png",
+    "public/mapMarkers/mm_32_stemless_GoldenRod_J.png"
+  ]
+}
